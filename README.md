@@ -1,0 +1,3 @@
+A script to convert Wealthsimple CSVs to TXF Format for TurboTax to generate 1099-B's. Also calculates aggregate interest and dividends.
+Amounts are converted to USD by the IRS conversion tables, which are hard-coded for the year.
+It's best to export the csv for as long as possible and then specify the current tax year, so it can calculate the sales against your longest held positions of an asset when doing the fifo lot accounting. Warnings are emitted if no matching buy is found for a sell.
